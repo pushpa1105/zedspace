@@ -1,0 +1,36 @@
+{
+  "nav": "Workspaces",
+  "page": {
+    "title": "Workspaces",
+    "description": "Every workspace on the platform, newest first."
+  },
+  "search": "Search by workspace name",
+  "empty": "No workspaces match.",
+  "table": {
+    "name": "Name",
+    "owner": "Owner",
+    "members": "Members",
+    "pages": "Pages",
+    "created": "Created",
+    "role": "Workspace role",
+    "joined": "Joined"
+  },
+  "roles": {
+    "owner": "Owner",
+    "admin": "Admin",
+    "member": "Member",
+    "guest": "Guest"
+  },
+  "detail": {
+    "summary": "Owned by {{owner}} ({{email}}) · pages outside the trash: {{pages}} · created {{created}}",
+    "members_one": "{{count}} member",
+    "members_other": "{{count}} members",
+    "noMembers": "This workspace has no members."
+  },
+  "delete": {
+    "label": "Delete workspace",
+    "title": "Delete {{name}}?",
+    "description": "The workspace, all of its pages (including the trash), their content, forms, automations and notifications are deleted for good. This cannot be undone.",
+    "done": "Workspace deleted"
+  }
+}

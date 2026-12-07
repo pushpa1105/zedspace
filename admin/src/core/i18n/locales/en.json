@@ -1,0 +1,72 @@
+{
+  "actions": {
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "back": "Back",
+    "search": "Search"
+  },
+  "shell": {
+    "account": "Account",
+    "signOut": "Sign out",
+    "toggleSidebar": "Toggle sidebar",
+    "language": "Language",
+    "commandMenu": "Search or jump to…",
+    "commandEmpty": "No results.",
+    "commandPages": "Pages",
+    "commandActions": "Actions",
+    "commandTheme": "Theme"
+  },
+  "pager": {
+    "previous": "Previous page",
+    "next": "Next page",
+    "status": "Page {{page}} of {{totalPages}}"
+  },
+  "theme": {
+    "customize": "Customize theme",
+    "description": "Changes are saved on this device and applied instantly.",
+    "mode": "Mode",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "color": "Color",
+    "customColor": "Custom color",
+    "radius": "Radius",
+    "font": "Font",
+    "scale": "Scale",
+    "reset": "Reset",
+    "copyCss": "Copy CSS",
+    "copied": "Theme CSS copied to the clipboard",
+    "copyFailed": "Couldn't access the clipboard"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundDescription": "The page you are looking for doesn't exist or has been moved.",
+    "forbidden": "This account is not a platform administrator",
+    "goHome": "Go home",
+    "somethingWrong": "Something went wrong",
+    "somethingWrongDescription": "An unexpected error occurred. Try refreshing the page.",
+    "refresh": "Refresh",
+    "forbiddenDescription": "{{email}} is signed in, but only administrators can use this portal. Sign out to use another account.",
+    "loadFailed": "This could not be loaded",
+    "retry": "Try again",
+    "mutationFailed": "That did not work"
+  },
+  "validation": {
+    "required": "Required",
+    "email": "Enter a valid email"
+  },
+  "confirm": {
+    "typeToConfirm": "Type {{text}} to confirm"
+  },
+  "apiErrors": {
+    "NETWORK": "Can't reach the server. Check your connection and that the API is running.",
+    "INVALID_CREDENTIALS": "Invalid email or password",
+    "ACCOUNT_SUSPENDED": "This account is suspended",
+    "CANNOT_MODIFY_SELF": "You cannot do this to your own account",
+    "FORBIDDEN": "Only platform administrators can do this",
+    "TOO_MANY_REQUESTS": "Too many requests. Wait a moment and try again.",
+    "USER_NOT_FOUND": "This user no longer exists",
+    "WORKSPACE_NOT_FOUND": "This workspace no longer exists",
+    "FOREIGN_KEY_VIOLATION": "This user created workspaces, pages or other content that still exists, so the account cannot be deleted. Suspend it instead."
+  }
+}

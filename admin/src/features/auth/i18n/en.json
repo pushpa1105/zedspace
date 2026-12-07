@@ -1,0 +1,11 @@
+{
+  "fields": {
+    "email": "Email",
+    "password": "Password"
+  },
+  "signIn": {
+    "title": "Zedspace Admin",
+    "description": "Sign in with a platform administrator account",
+    "submit": "Sign in"
+  }
+}

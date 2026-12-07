@@ -1,0 +1,15 @@
+{
+  "nav": "Automatizaciones",
+  "page": {
+    "title": "Estado de las automatizaciones",
+    "description": "Ejecuciones de automatización que fallaron, en todos los espacios de trabajo, las más recientes primero."
+  },
+  "empty": "Ninguna ejecución de automatización ha fallado.",
+  "noError": "No se registró ningún mensaje de error",
+  "table": {
+    "automation": "Automatización",
+    "workspace": "Espacio de trabajo",
+    "error": "Error",
+    "failed": "Iniciada"
+  }
+}

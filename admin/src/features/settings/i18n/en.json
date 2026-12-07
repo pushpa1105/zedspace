@@ -1,0 +1,26 @@
+{
+  "nav": "Settings",
+  "commands": {
+    "appearance": "Customize appearance"
+  },
+  "page": {
+    "title": "Settings",
+    "description": "Appearance and language of the portal, saved on this device."
+  },
+  "tabs": {
+    "appearance": "Appearance",
+    "language": "Language"
+  },
+  "appearance": {
+    "title": "Appearance",
+    "description": "Customize how the app looks. Changes are saved on this device.",
+    "preview": "Preview",
+    "previewTitle": "The quick brown fox",
+    "previewText": "Every component reads the same design tokens, so changes apply everywhere instantly.",
+    "previewSwitch": "Notifications"
+  },
+  "language": {
+    "title": "Language",
+    "description": "Choose the language of the interface."
+  }
+}

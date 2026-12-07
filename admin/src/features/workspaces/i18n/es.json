@@ -1,0 +1,36 @@
+{
+  "nav": "Espacios de trabajo",
+  "page": {
+    "title": "Espacios de trabajo",
+    "description": "Todos los espacios de trabajo de la plataforma, los más recientes primero."
+  },
+  "search": "Buscar por nombre del espacio",
+  "empty": "Ningún espacio de trabajo coincide.",
+  "table": {
+    "name": "Nombre",
+    "owner": "Propietario",
+    "members": "Miembros",
+    "pages": "Páginas",
+    "created": "Creado",
+    "role": "Rol en el espacio",
+    "joined": "Se unió"
+  },
+  "roles": {
+    "owner": "Propietario",
+    "admin": "Admin",
+    "member": "Miembro",
+    "guest": "Invitado"
+  },
+  "detail": {
+    "summary": "Propiedad de {{owner}} ({{email}}) · páginas fuera de la papelera: {{pages}} · creado el {{created}}",
+    "members_one": "{{count}} miembro",
+    "members_other": "{{count}} miembros",
+    "noMembers": "Este espacio de trabajo no tiene miembros."
+  },
+  "delete": {
+    "label": "Eliminar espacio de trabajo",
+    "title": "¿Eliminar {{name}}?",
+    "description": "El espacio de trabajo, todas sus páginas (incluida la papelera), su contenido, formularios, automatizaciones y notificaciones se eliminan definitivamente. No se puede deshacer.",
+    "done": "Espacio de trabajo eliminado"
+  }
+}

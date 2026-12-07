@@ -1,0 +1,15 @@
+{
+  "nav": "Automations",
+  "page": {
+    "title": "Automation health",
+    "description": "Automation runs that failed, across all workspaces, newest first."
+  },
+  "empty": "No automation run has failed.",
+  "noError": "No error message was recorded",
+  "table": {
+    "automation": "Automation",
+    "workspace": "Workspace",
+    "error": "Error",
+    "failed": "Started"
+  }
+}

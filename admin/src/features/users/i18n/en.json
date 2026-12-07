@@ -1,0 +1,58 @@
+{
+  "nav": "Users",
+  "page": {
+    "title": "Users",
+    "description": "Every account on the platform, newest first."
+  },
+  "search": "Search by name or email",
+  "empty": "No users match.",
+  "you": "You",
+  "done": "Done",
+  "table": {
+    "name": "Name",
+    "role": "Platform role",
+    "status": "Status",
+    "created": "Created",
+    "actionsFor": "Actions for {{displayName}}"
+  },
+  "roles": {
+    "user": "User",
+    "admin": "Admin"
+  },
+  "status": {
+    "active": "Active",
+    "suspended": "Suspended"
+  },
+  "actions": {
+    "makeAdmin": {
+      "label": "Make admin",
+      "title": "Make {{displayName}} a platform admin?",
+      "description": "They will be able to use this portal: manage every user and delete any workspace. Their role takes effect the next time their session refreshes (within 15 minutes)."
+    },
+    "makeUser": {
+      "label": "Remove admin role",
+      "title": "Remove the admin role from {{displayName}}?",
+      "description": "They keep their account and workspaces but lose access to this portal. A session that is already open keeps admin access until it refreshes (at most 15 minutes)."
+    },
+    "suspend": {
+      "label": "Suspend",
+      "title": "Suspend {{displayName}}?",
+      "description": "They are signed out everywhere and cannot sign in until reactivated. Their content stays. A page they have open keeps working until its access token expires (at most 15 minutes)."
+    },
+    "reactivate": {
+      "label": "Reactivate",
+      "title": "Reactivate {{displayName}}?",
+      "description": "They will be able to sign in again."
+    },
+    "revokeSessions": {
+      "label": "Sign out everywhere",
+      "title": "Sign {{displayName}} out everywhere?",
+      "description": "Every session is revoked; they must sign in again on each device. A page they have open keeps working until its access token expires (at most 15 minutes)."
+    },
+    "delete": {
+      "label": "Delete user",
+      "title": "Delete {{displayName}}?",
+      "description": "The account, its sessions and its workspace memberships are deleted for good. This is refused while content the user created still exists."
+    }
+  }
+}

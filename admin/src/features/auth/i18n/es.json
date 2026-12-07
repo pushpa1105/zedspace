@@ -1,0 +1,11 @@
+{
+  "fields": {
+    "email": "Correo electrónico",
+    "password": "Contraseña"
+  },
+  "signIn": {
+    "title": "Zedspace Admin",
+    "description": "Inicia sesión con una cuenta de administrador de la plataforma",
+    "submit": "Iniciar sesión"
+  }
+}

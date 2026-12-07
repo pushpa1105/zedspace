@@ -1,0 +1,58 @@
+{
+  "nav": "Usuarios",
+  "page": {
+    "title": "Usuarios",
+    "description": "Todas las cuentas de la plataforma, las más recientes primero."
+  },
+  "search": "Buscar por nombre o correo",
+  "empty": "Ningún usuario coincide.",
+  "you": "Tú",
+  "done": "Hecho",
+  "table": {
+    "name": "Nombre",
+    "role": "Rol de plataforma",
+    "status": "Estado",
+    "created": "Creada",
+    "actionsFor": "Acciones para {{displayName}}"
+  },
+  "roles": {
+    "user": "Usuario",
+    "admin": "Admin"
+  },
+  "status": {
+    "active": "Activa",
+    "suspended": "Suspendida"
+  },
+  "actions": {
+    "makeAdmin": {
+      "label": "Hacer admin",
+      "title": "¿Hacer a {{displayName}} admin de la plataforma?",
+      "description": "Podrá usar este portal: gestionar a todos los usuarios y eliminar cualquier espacio de trabajo. El rol se aplica la próxima vez que su sesión se renueve (en 15 minutos como máximo)."
+    },
+    "makeUser": {
+      "label": "Quitar rol de admin",
+      "title": "¿Quitar el rol de admin a {{displayName}}?",
+      "description": "Conserva su cuenta y sus espacios de trabajo, pero pierde el acceso a este portal. Una sesión ya abierta mantiene el acceso de admin hasta que se renueve (15 minutos como máximo)."
+    },
+    "suspend": {
+      "label": "Suspender",
+      "title": "¿Suspender a {{displayName}}?",
+      "description": "Se cierra su sesión en todas partes y no podrá iniciar sesión hasta que se reactive. Su contenido se conserva. Una página que tenga abierta sigue funcionando hasta que caduque su token de acceso (15 minutos como máximo)."
+    },
+    "reactivate": {
+      "label": "Reactivar",
+      "title": "¿Reactivar a {{displayName}}?",
+      "description": "Podrá volver a iniciar sesión."
+    },
+    "revokeSessions": {
+      "label": "Cerrar sesión en todas partes",
+      "title": "¿Cerrar la sesión de {{displayName}} en todas partes?",
+      "description": "Se revocan todas las sesiones; tendrá que iniciar sesión de nuevo en cada dispositivo. Una página que tenga abierta sigue funcionando hasta que caduque su token de acceso (15 minutos como máximo)."
+    },
+    "delete": {
+      "label": "Eliminar usuario",
+      "title": "¿Eliminar a {{displayName}}?",
+      "description": "La cuenta, sus sesiones y su pertenencia a espacios de trabajo se eliminan definitivamente. Se rechaza mientras exista contenido creado por el usuario."
+    }
+  }
+}

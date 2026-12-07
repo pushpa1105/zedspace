@@ -1,0 +1,21 @@
+{
+  "nav": "Resumen",
+  "page": {
+    "title": "Resumen",
+    "description": "Totales de toda la plataforma, contados al cargar esta página."
+  },
+  "stats": {
+    "users": { "label": "Usuarios", "hint": "Todas las cuentas, incluidas las suspendidas" },
+    "workspaces": { "label": "Espacios de trabajo", "hint": "Todos los espacios de trabajo" },
+    "pages": { "label": "Páginas", "hint": "No se cuentan las páginas en la papelera" },
+    "activeSessions": {
+      "label": "Sesiones activas",
+      "hint": "Inicios de sesión que no están revocados ni caducados"
+    },
+    "recentSignups": { "label": "Registros", "hint": "Cuentas creadas en los últimos 7 días" },
+    "recentFailedRuns": {
+      "label": "Ejecuciones de automatización fallidas",
+      "hint": "Ejecuciones que fallaron en los últimos 7 días"
+    }
+  }
+}

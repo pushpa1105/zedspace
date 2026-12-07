@@ -1,0 +1,26 @@
+{
+  "nav": "Ajustes",
+  "commands": {
+    "appearance": "Personalizar apariencia"
+  },
+  "page": {
+    "title": "Ajustes",
+    "description": "Apariencia e idioma del portal, guardados en este dispositivo."
+  },
+  "tabs": {
+    "appearance": "Apariencia",
+    "language": "Idioma"
+  },
+  "appearance": {
+    "title": "Apariencia",
+    "description": "Personaliza el aspecto de la app. Los cambios se guardan en este dispositivo.",
+    "preview": "Vista previa",
+    "previewTitle": "El veloz murciélago hindú",
+    "previewText": "Todos los componentes leen los mismos tokens de diseño, así que los cambios se aplican al instante.",
+    "previewSwitch": "Notificaciones"
+  },
+  "language": {
+    "title": "Idioma",
+    "description": "Elige el idioma de la interfaz."
+  }
+}

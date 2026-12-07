@@ -1,0 +1,21 @@
+{
+  "nav": "Overview",
+  "page": {
+    "title": "Overview",
+    "description": "Totals across the whole platform, counted when this page loads."
+  },
+  "stats": {
+    "users": { "label": "Users", "hint": "All accounts, including suspended ones" },
+    "workspaces": { "label": "Workspaces", "hint": "All workspaces" },
+    "pages": { "label": "Pages", "hint": "Pages in the trash are not counted" },
+    "activeSessions": {
+      "label": "Active sessions",
+      "hint": "Sign-ins that are neither revoked nor expired"
+    },
+    "recentSignups": { "label": "Sign-ups", "hint": "Accounts created in the last 7 days" },
+    "recentFailedRuns": {
+      "label": "Failed automation runs",
+      "hint": "Runs that failed in the last 7 days"
+    }
+  }
+}

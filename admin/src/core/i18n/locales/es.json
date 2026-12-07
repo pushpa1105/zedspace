@@ -1,0 +1,72 @@
+{
+  "actions": {
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "back": "Volver",
+    "search": "Buscar"
+  },
+  "shell": {
+    "account": "Cuenta",
+    "signOut": "Cerrar sesión",
+    "toggleSidebar": "Mostrar/ocultar barra lateral",
+    "language": "Idioma",
+    "commandMenu": "Buscar o ir a…",
+    "commandEmpty": "Sin resultados.",
+    "commandPages": "Páginas",
+    "commandActions": "Acciones",
+    "commandTheme": "Tema"
+  },
+  "pager": {
+    "previous": "Página anterior",
+    "next": "Página siguiente",
+    "status": "Página {{page}} de {{totalPages}}"
+  },
+  "theme": {
+    "customize": "Personalizar tema",
+    "description": "Los cambios se guardan en este dispositivo y se aplican al instante.",
+    "mode": "Modo",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema",
+    "color": "Color",
+    "customColor": "Color personalizado",
+    "radius": "Radio",
+    "font": "Fuente",
+    "scale": "Escala",
+    "reset": "Restablecer",
+    "copyCss": "Copiar CSS",
+    "copied": "CSS del tema copiado al portapapeles",
+    "copyFailed": "No se pudo acceder al portapapeles"
+  },
+  "errors": {
+    "notFound": "Página no encontrada",
+    "notFoundDescription": "La página que buscas no existe o se ha movido.",
+    "forbidden": "Esta cuenta no es administradora de la plataforma",
+    "goHome": "Ir al inicio",
+    "somethingWrong": "Algo salió mal",
+    "somethingWrongDescription": "Ocurrió un error inesperado. Intenta recargar la página.",
+    "refresh": "Recargar",
+    "forbiddenDescription": "{{email}} ha iniciado sesión, pero solo los administradores pueden usar este portal. Cierra sesión para usar otra cuenta.",
+    "loadFailed": "No se pudo cargar",
+    "retry": "Reintentar",
+    "mutationFailed": "No se pudo completar"
+  },
+  "validation": {
+    "required": "Obligatorio",
+    "email": "Introduce un correo válido"
+  },
+  "confirm": {
+    "typeToConfirm": "Escribe {{text}} para confirmar"
+  },
+  "apiErrors": {
+    "NETWORK": "No se puede conectar con el servidor. Revisa tu conexión y que la API esté en marcha.",
+    "INVALID_CREDENTIALS": "Correo o contraseña incorrectos",
+    "ACCOUNT_SUSPENDED": "Esta cuenta está suspendida",
+    "CANNOT_MODIFY_SELF": "No puedes hacer esto con tu propia cuenta",
+    "FORBIDDEN": "Solo los administradores de la plataforma pueden hacer esto",
+    "TOO_MANY_REQUESTS": "Demasiadas solicitudes. Espera un momento y vuelve a intentarlo.",
+    "USER_NOT_FOUND": "Este usuario ya no existe",
+    "WORKSPACE_NOT_FOUND": "Este espacio de trabajo ya no existe",
+    "FOREIGN_KEY_VIOLATION": "Este usuario creó espacios de trabajo, páginas u otro contenido que todavía existe, así que la cuenta no se puede eliminar. Suspéndela."
+  }
+}
